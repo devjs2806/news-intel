@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+*.db
+*.db-journal
+
+# Environment variables - IMPORTANT!
+.env
+.env.local
+
+# Node
+node_modules/
+package-lock.json
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Data
+data/*.db
+data/*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+Thumbs.db

@@ -1,0 +1,10 @@
+1. Create virtual environment (backend)
+    python -m venv venv
+venv\Scripts\activate.bat
+
+2. Seed the sample data 
+python -m pipeline.seed_sample
+
+3. Frontend
+cd Frontend
+npm run dev
